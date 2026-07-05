@@ -1,0 +1,15 @@
+venv/
+env/
+.venv/
+API KEYS.txt
+API_KEYS.txt
+.env
+creditcard.csv
+*.csv
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+*.mp4
